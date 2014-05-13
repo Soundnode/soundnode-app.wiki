@@ -1,6 +1,6 @@
 ## Dependencies
 
-You will need [node.js](http://nodejs.org/). Then install grunt and bower:
+You will need [node.js](http://nodejs.org/). Then install grunt:
 ```
 $ npm install -g grunt-cli
 ```
