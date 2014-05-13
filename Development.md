@@ -1,5 +1,3 @@
-# For Linux distributions
-
 ## Dependencies
 
 You will need [node.js](http://nodejs.org/). Then install grunt and bower:
