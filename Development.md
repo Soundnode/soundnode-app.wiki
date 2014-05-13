@@ -48,9 +48,9 @@ After this a console will appear, then write the following codes:-
 
 ## Dependencies
 
-- You will need nodejs, grunt and bower:
+- You will need nodejs, grunt:
 ```
-$ npm install -g grunt-cli bower
+$ npm install -g grunt-cli
 ```
 
 ## Running and debugging
@@ -60,7 +60,6 @@ Run at least once to install dependencies and generate css files.
 $ npm install
 $ grunt build
 ```
-_You do not have to run 'bower install' anymore due to 'npm install' doing this automatically since 21st of April._
 
 You can also build for all platforms with:
 ```
