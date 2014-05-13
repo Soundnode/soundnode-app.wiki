@@ -30,9 +30,6 @@ Currently Gaze to watch all files and reload the app is disabled due to memory l
 
 ***
 
-
-Arch Linux users can use the almost-always-up-to-date [AUR package](https://aur.archlinux.org/packages/popcorntime-git/). This, however is unsupported by Popcorn Time, use it at your own risk.
-
 # For Windows
 
 ## Apps needed
