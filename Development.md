@@ -4,7 +4,7 @@
 
 You will need [node.js](http://nodejs.org/). Then install grunt and bower:
 ```
-$ npm install -g grunt-cli bower
+$ npm install -g grunt-cli
 ```
 
 ## Running and debugging
