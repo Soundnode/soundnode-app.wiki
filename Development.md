@@ -38,4 +38,4 @@ Currently Gaze to watch all files and reload the app is disabled due to memory l
  * install both and then go to the folder where the app is like this: "G:\GitHub" and then that will be the folders of the app and right click, then go to "Git Branch" and choose version, after that click on "Git Bash"
 ![windows image](http://i.imgur.com/I5Rp4h5.png)
 
-After this a console will appear, then write the following codes above.
+After this a console will appear, then write the following [codes above](https://github.com/Soundnode/soundnode-app/wiki/Development#running-and-debugging)
