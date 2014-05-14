@@ -12,6 +12,11 @@ Run at least once to install dependencies
 $ npm install
 ```
 
+Watch for SCSS/CSS changes:
+```
+$ grunt watch
+```
+
 You can also build for all platforms with:
 ```
 $ grunt build
