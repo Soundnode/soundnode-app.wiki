@@ -14,15 +14,7 @@ $ npm install
 
 You can also build for all platforms with:
 ```
-$ grunt build --platforms=all
-```
-
-To run the program use the command for your system
-```
-$ grunt exec:win
-$ grunt exec:mac
-$ grunt exec:linux32
-$ grunt exec:linux64
+$ grunt build
 ```
 Press F12 to display the dev tools. Enjoy!
 
