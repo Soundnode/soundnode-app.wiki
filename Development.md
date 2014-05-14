@@ -38,45 +38,4 @@ Currently Gaze to watch all files and reload the app is disabled due to memory l
  * install both and then go to the folder where the app is like this: "G:\GitHub" and then that will be the folders of the app and right click, then go to "Git Branch" and choose version, after that click on "Git Bash"
 ![windows image](http://i.imgur.com/I5Rp4h5.png)
 
-After this a console will appear, then write the following codes:-
-
-## Dependencies
-
-- You will need nodejs, grunt:
-```
-$ npm install -g grunt-cli
-```
-
-## Running and debugging
-
-Run at least once to install dependencies and generate css files.
-```
-$ npm install
-$ grunt build
-```
-
-You can also build for all platforms with:
-```
-$ grunt build --platforms=all
-```
-
-To run the program:
-Windows
-```
-$ grunt exec:win
-```
-MAC
-```
-$ grunt exec:mac
-```
-linux32
-```
-$ grunt exec:linux32
-```
-linux64
-```
-$ grunt exec:linux64
-```
-Press F12 to display the dev tools. Enjoy!
-
-Currently Gaze to watch all files and reload the app is disabled due to memory leaks and instability.
+After this a console will appear, then write the following codes above.
