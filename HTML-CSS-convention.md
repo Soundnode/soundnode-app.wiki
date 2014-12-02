@@ -1,4 +1,4 @@
-**For*
+**For**
 
 - Maintainability 
 - Reduce the effort needed to read and understand source code
