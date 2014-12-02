@@ -3,7 +3,7 @@ Node-Webkit don't support mp3 and h264 in video and audio tag by default because
 But here's how to add support.
 
 **Important**
-The codec libs you are going to need to work properly are hosted [here](https://github.com/Soundnode/soundnode-app/tree/master/app/public/assets/audio-libs)
+The codec libs you are going to need to work properly are hosted [here](https://github.com/Soundnode/soundnode-app/tree/master/assets/codecs-libs)
 <br>
 `ps: (windows is the .dll) and (Mac is the .so)`
 
