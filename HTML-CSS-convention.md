@@ -6,7 +6,7 @@
 
 Please follow the Architecture/Convention showed below.
 
-If what you are developing is a component the CSS file must be a separate file inside [this folder](https://github.com/Soundnode/soundnode-app/tree/master/app/public/stylesheets/sass/_components)
+Try see everything as a component the CSS file must be a separate file inside [this folder](https://github.com/Soundnode/soundnode-app/tree/master/app/public/stylesheets/sass/_components)
 
 lowerCamelCase with snake_case name convention.
 
