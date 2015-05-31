@@ -9,11 +9,6 @@ To report bugs you can head to https://github.com/Soundnode/soundnode-app/issues
 
 ps: This will be changed to a better and easier way to report/ask questions
 
-### Bugs
-
-- [Windows] Bug happening on Windows platform if the track is to long the App crash (being investigated)
-- [All platforms] Sometimes next song can't play and App crash (being investigated)
-
 ### What to know
 
 - As Soundnode depends on Soundcloud any problem that Soundcloud face with the API/servers it will affect Soundnode.
