@@ -23,11 +23,6 @@ $ grunt build
 ```
 Press F12 to display the dev tools. Enjoy!
 
-**Attention: grunt build are not currently working for development.** <br>
-please take a look here for [development build](https://github.com/Soundnode/soundnode-app/wiki/Development#ideseditors)
-
-Currently Gaze to watch all files and reload the app is disabled due to memory leaks and instability.
-
 ***
 
 # For Windows
