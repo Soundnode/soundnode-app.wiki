@@ -7,7 +7,7 @@ The codec libs you are going to need to work properly are hosted [here](https://
 <br>
 `ps: (windows is the .dll) and (Mac is the .so)`
 
-Please follow this instructions on Node-Webkit wiki on [how to install](https://github.com/rogerwang/node-webkit/wiki/Support-mp3-and-h264-in-video-and-audio-tag).
+Please follow this instructions on Node-Webkit wiki on [how to install](https://github.com/nwjs/nw.js/wiki/Using-MP3-%26-MP4-%28H.264%29-using-the--video--%26--audio--tags.).
 <br>
 Just don't forget to use the codec libs hosted [here](https://github.com/Soundnode/soundnode-app/tree/master/assets/codecs-libs)
 
