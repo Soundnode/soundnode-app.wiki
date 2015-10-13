@@ -1,7 +1,7 @@
 Soundnode App is a Open-Source project to support Soundcloud for desktop. <br>
 Built with Node-Webkit, Node.js, Angular.js and consuming Soundcloud API.
 
-Released version is currently at beta version 0.5.9
+Released version is currently at beta version 0.6.0
 
 ### How to report
 
