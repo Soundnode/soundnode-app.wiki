@@ -21,7 +21,7 @@ You can also build for all platforms with:
 ```
 $ grunt build
 ```
-Press F12 to display the dev tools. Enjoy!
+Press `Cmd+/` (`Ctrl+/` on Windows) to display the dev tools. Enjoy!
 
 ***
 
