@@ -3,6 +3,7 @@
 You will need [node.js](http://nodejs.org/). Then install grunt:
 ```
 $ npm install -g grunt-cli
+$ npm install -g webpack
 ```
 
 ## Running and debugging
