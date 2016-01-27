@@ -39,6 +39,6 @@ Press `Cmd+/` (`Ctrl+/` on Windows) to display the dev tools. Enjoy!
 
 After this a console will appear, then write the following [codes above](https://github.com/Soundnode/soundnode-app/wiki/Development#running-and-debugging)
 
-## IDE's/Editors
+## IDEs/Editors
 
 Debug using Sublime Text 2/3 [here](https://github.com/rogerwang/node-webkit/wiki/Debugging-with-Sublime-Text-2-and-3)
