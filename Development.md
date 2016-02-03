@@ -4,6 +4,7 @@ You must have installed [Git](http://git-scm.com/) for cloning this repo, after 
 ```sh
 git clone https://github.com/Soundnode/soundnode-app.git
 ```
+After that `cd` to the directory where you cloned it.
 
 ## Dependencies
 
@@ -41,4 +42,4 @@ Press <kbd>Cmd+/</kbd> (<kbd>Ctrl+/</kbd> on Windows) to display the dev tools. 
 * [Git for Windows](http://git-for-windows.github.io/) - for cloning the repository
 * [Node.js](http://nodejs.org/) - the programming language Soundnode is written in
 
-After this a console will appear, then write the [codes above](#)
+Right click in the folder where you want to clone the repo, select `Git Bash` and then write the [commands above](#).
