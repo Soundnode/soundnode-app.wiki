@@ -1,44 +1,44 @@
+## Cloning
+
+You must have installed [Git](http://git-scm.com/) for cloning this repo, after that run:
+```sh
+git clone https://github.com/Soundnode/soundnode-app.git
+```
+
 ## Dependencies
 
-You will need [node.js](http://nodejs.org/). Then install grunt:
-```
-$ npm install -g grunt-cli
-$ npm install -g webpack
+You will also need to install [Node.js](http://nodejs.org/).
+After that install [Grunt](http://gruntjs.com/) and [Webpack](https://webpack.github.io/):
+```sh
+npm i -g grunt-cli webpack
 ```
 
 ## Running and debugging
 
-Run at least once to install dependencies
-```
-$ npm install
+Run the following once to install the dependencies:
+```sh
+npm i
 ```
 
 Watch for SCSS/CSS changes:
-```
-$ grunt watch
+```sh
+grunt watch
 ```
 
 You can also build for all platforms with:
+```sh
+grunt build
 ```
-$ grunt build
-```
-Press `Cmd+/` (`Ctrl+/` on Windows) to display the dev tools. Enjoy!
 
-***
+Press <kbd>Cmd+/</kbd> (<kbd>Ctrl+/</kbd> on Windows) to display the dev tools. Enjoy!
 
-# For Windows
+---
 
-## Apps needed
+## For Windows
 
-* [Git](http://git-scm.com/) - this is the base for every thing.
- * Note: Select this option while installing git <br>
-![Git Installion](http://imgur.com/QbVf2rc.png)
-* [NodeJs](http://nodejs.org/) - the base for the server
- * install both and then go to the folder where the app is like this: "G:\GitHub" and then that will be the folders of the app and right click, then go to "Git Branch" and choose version, after that click on "Git Bash"
-![windows image](http://i.imgur.com/I5Rp4h5.png)
+### Apps needed
 
-After this a console will appear, then write the following [codes above](https://github.com/Soundnode/soundnode-app/wiki/Development#running-and-debugging)
+* [Git for Windows](http://git-for-windows.github.io/) - for cloning the repository
+* [Node.js](http://nodejs.org/) - the programming language Soundnode is written in
 
-## IDEs/Editors
-
-Debug using Sublime Text 2/3 [here](https://github.com/rogerwang/node-webkit/wiki/Debugging-with-Sublime-Text-2-and-3)
+After this a console will appear, then write the [codes above](#)
