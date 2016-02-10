@@ -13,7 +13,7 @@ If you are unfamiliar how debian packaging works, here a short explanation on wh
 In the end, your signed debian package is in the parent directory of the directory you called `debuild` in.
 
 ## Limitations
-Currently, this only builds the linux64 version of the soundnode-app.
+Currently, this uses the linux64 version of the soundnode-app to put in the debian package.
 
 # Test the building process
 Just run `make install` and look in the `SNA_INSTALL_LOCATION` (see Makefile), usually `/tmp/opt/soundnodeapp/`.
