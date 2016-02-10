@@ -1,5 +1,5 @@
 
-# Building the `.deb` file.
+# Building the `.deb` file
 
 In order to build the debian package, we need to
 
