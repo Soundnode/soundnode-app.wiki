@@ -18,7 +18,7 @@ npm i -g grunt-cli webpack
 
 Run the following once to install the dependencies:
 ```sh
-npm i
+npm i --legacy-bundling
 ```
 
 Watch for SCSS/CSS changes:
