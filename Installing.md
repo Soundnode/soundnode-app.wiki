@@ -6,3 +6,4 @@
 * [Homebrew](http://macappstore.org/soundnode/)
 
 # Installing on Windows
+* [Chocolatey](https://chocolatey.org/packages/soundnode-app)
