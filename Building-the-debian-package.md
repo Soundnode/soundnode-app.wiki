@@ -1,12 +1,12 @@
 # Building the `.deb` file
 
-In order to build the debian package, we need to
-
-1. Have [make](http://packages.ubuntu.com/de/xenial/build-essential)
-   and [fpm](https://github.com/jordansissel/fpm) installed.
-2. Run `make deb`
-
-The two `*.deb` files can be found in `fpm/packages`. They are **not** signed.
+1. Install docker since this is how we're gonna roll
+2. Clone `https://github.com/JonasGroeger/soundnode-app-debian/`
+3. `cd soundnode-app-debian`
+4. `docker build --rm=false -t soundnode-app-build .`
+5. Remember the container ID
+6. docker cp $CONTAINER_ID:/root/dist .
+7. ls dist/
 
 [@JonasGroeger](https://github.com/JonasGroeger) maintains a repository at
 [Packagecloud.io](https://packagecloud.io/JonasGroeger/soundnode) for ease of
