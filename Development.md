@@ -8,10 +8,10 @@ After that `cd` to the directory where you cloned it.
 
 ## Dependencies
 
-You will also need to install [Node.js](http://nodejs.org/).
-After that install [Grunt](http://gruntjs.com/) and [Webpack](https://webpack.github.io/):
+Node v6+[Node.js](http://nodejs.org/).
+
 ```sh
-npm i -g grunt-cli webpack
+npm i
 ```
 
 ## Running and debugging
