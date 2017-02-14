@@ -34,7 +34,7 @@ npm package:all
 
 To see all tasks available please head to [tasks](https://github.com/Soundnode/soundnode-app/blob/master/package.json#L6)
 
-Press <kbd>Cmd+/</kbd> (<kbd>Ctrl+/</kbd> on Windows) to display the dev tools. Enjoy!
+Press <kbd>alt+cmd+i</kbd> on Mac (previous build <kbd>Ctrl+/</kbd> on Windows or <kbd>cmd+/</kbd> for Mac) to display the devtools. Enjoy!
 
 ---
 
