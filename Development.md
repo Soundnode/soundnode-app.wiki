@@ -16,13 +16,18 @@ npm i
 
 ## Running and debugging
 
+Now that you got everything installed you can run in development mode which will open the devtools automatically when passing the flag `NODE_ENV=development`.
+
+```sh
+NODE_ENV=development npm start
+```
 
 When everything is installed you should be able to watch for changes in JS and SASS files:
 ```sh
 npm watch
 ```
 
-You can also build for all platforms with:
+You can also build for all platforms with (ps tasks for specific platforms are available):
 ```sh
 npm package:all
 ```
