@@ -8,7 +8,7 @@ After that `cd` to the directory where you cloned it.
 
 ## Dependencies
 
-Node v6+[Node.js](http://nodejs.org/).
+Node v6+ [Node.js](http://nodejs.org/).
 
 ```sh
 npm i
