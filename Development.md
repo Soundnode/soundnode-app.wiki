@@ -16,28 +16,26 @@ npm i
 
 ## Running and debugging
 
-Run the following once to install the dependencies:
-```sh
-npm i --legacy-bundling
-```
 
-Watch for SCSS/CSS changes:
+When everything is installed you should be able to watch for changes in JS and SASS files:
 ```sh
-grunt watch
+npm watch
 ```
 
 You can also build for all platforms with:
 ```sh
-grunt build
+npm package:all
 ```
+
+To see all tasks available please head to [tasks](https://github.com/Soundnode/soundnode-app/blob/master/package.json#L6)
 
 Press <kbd>Cmd+/</kbd> (<kbd>Ctrl+/</kbd> on Windows) to display the dev tools. Enjoy!
 
 ---
 
-## For Windows
+### For Windows
 
-### Apps needed
+## requirements
 
 * [Git for Windows](http://git-for-windows.github.io/) - for cloning the repository
 * [Node.js](http://nodejs.org/) - the programming language Soundnode is written in
