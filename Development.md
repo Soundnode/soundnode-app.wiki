@@ -38,8 +38,6 @@ Press <kbd>alt+cmd+i</kbd> on Mac (previous build <kbd>Ctrl+/</kbd> on Windows o
 
 ---
 
-### For Windows
-
 ## requirements
 
 * [Git for Windows](http://git-for-windows.github.io/) - for cloning the repository
