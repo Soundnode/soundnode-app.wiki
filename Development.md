@@ -24,12 +24,12 @@ NODE_ENV=development npm start
 
 When everything is installed you should be able to watch for changes in JS and SASS files:
 ```sh
-npm watch
+npm run watch
 ```
 
 You can also build for all platforms with (ps tasks for specific platforms are available):
 ```sh
-npm package:all
+npm run release
 ```
 
 To see all tasks available please head to [tasks](https://github.com/Soundnode/soundnode-app/blob/master/package.json#L6)
