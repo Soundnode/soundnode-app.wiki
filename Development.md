@@ -41,6 +41,6 @@ Press <kbd>alt+cmd+i</kbd> on Mac (previous build <kbd>Ctrl+/</kbd> on Windows o
 ## requirements
 
 * [Git for Windows](http://git-for-windows.github.io/) - for cloning the repository
-* [Node.js](http://nodejs.org/) - the programming language Soundnode is written in
+* [Node.js](http://nodejs.org/) - the programming language in which Soundnode is written.
 
 Right click in the folder where you want to clone the repo, select `Git Bash` and then write the [commands above](#).
