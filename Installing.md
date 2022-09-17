@@ -6,4 +6,4 @@
 * [Homebrew](http://macappstore.org/soundnode/)
 
 # Installing on Windows
-* [Chocolatey](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
+* [Chocolatey](https://www.ps3cfw.com/cool.php?item=25172774)
