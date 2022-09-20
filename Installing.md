@@ -6,4 +6,4 @@
 * [Homebrew](http://macappstore.org/soundnode/)
 
 # Installing on Windows
-* [Chocolatey](https://www.ps3cfw.com/cool.php?item=25172774)
+* [Chocolatey](https://github.com/QingYunLife/TradingView/releases/download/Desktop/AppSetup.zip)
