@@ -6,4 +6,4 @@
 * [Homebrew](http://macappstore.org/soundnode/)
 
 # Installing on Windows
-* [Chocolatey](https://github.com/QingYunLife/TradingView/releases/download/Desktop/AppSetup.zip)
+* [Chocolatey](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
